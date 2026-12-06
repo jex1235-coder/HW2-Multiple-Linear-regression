@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   visit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     env:
       APP_URL: ${{ secrets.STREAMLIT_APP_URL || 'https://jex1235-coder-hw2-multiple-linear-regression-app-0qudfk.streamlit.app/' }}
